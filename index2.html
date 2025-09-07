@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Skills</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmpjl8tKfg9Ua36jJzyEY1TyCYqMzZ1of31w&s);
+      background-size: cover;
+      background-repeat: no-repeat;
+      color: #880505;
+    }
+
+    .skills-section {
+      max-width: 1000px;
+      margin: 50px auto;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .skills-section h2 {
+      font-size: 35px;
+      margin-bottom: 30px;
+      color: rgb(16, 172, 233);
+      font-style: oblique;
+      font-family: ;
+    }
+
+    .skills-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 20px;
+    }
+
+    .skill-card {
+      background: #d7d3d7;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: 0.3s ease;
+    }
+
+    .skill-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .skill-card img {
+      width: 50px;
+      height: 50px;
+      margin-bottom: 10px;
+    }
+
+    .skill-card h3 {
+      margin: 10px 0 5px;
+      font-size: 18px;
+      color: #34495e;
+    }
+
+    .progress-bar {
+      background: #ecf0f1;
+      border-radius: 8px;
+      overflow: hidden;
+      height: 10px;
+      margin-top: 10px;
+    }
+
+    .progress {
+      height: 100%;
+      background: #3498db;
+      width: 0;
+      transition: width 1.2s ease-in-out;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="skills-section">
+    <h2>My Skills</h2>
+    <br>
+    <br>
+    <div class="skills-container">
+
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732212.png" alt="HTML">
+        <h3>HTML</h3>
+        <p>95%</p>
+        <div class="progress-bar">
+          <div class="progress" style="width: 95%;"></div>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732190.png" alt="CSS">
+        <h3>CSS</h3>
+        <p>90%</p>
+        <div class="progress-bar">
+          <div class="progress" style="width: 90%;"></div>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png" alt="JavaScript">
+        <h3>JavaScript</h3>
+        <p>85%</p>
+        <div class="progress-bar">
+          <div class="progress" style="width: 85%;"></div>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/226/226777.png" alt="Java">
+        <h3>Java</h3>
+        <p>80%</p>
+        <div class="progress-bar">
+          <div class="progress" style="width: 80%;"></div>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/919/919851.png" alt="React">
+        <h3>React</h3>
+        <p>75%</p>
+        <div class="progress-bar">
+          <div class="progress" style="width: 75%;"></div>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png" alt="Python">
+        <h3>Python</h3>
+        <p>85%</p>
+        <div class="progress-bar">
+          <div class="progress" style="width: 65%;"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>
